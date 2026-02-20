@@ -1,0 +1,147 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Model checkpoints and weights (exclude these, but allow example JSON/CSV outputs)
+results/*/*.safetensors
+results/*/*.bin
+results/*/*.pt
+results/*/*.pth
+results/*/*.h5
+results/*/*.pkl
+results/*/*.pth.tar
+results/*/adapter_config.json
+results/*/adapter_model.safetensors
+results/*/trainer_state.pt
+results/*/ckpt_*/
+results/*/best/
+results/*/merged/
+results/*/tokenizer.json
+results/*/tokenizer_config.json
+results/*/vocab.json
+results/*/merges.txt
+results/*/added_tokens.json
+results/*/special_tokens_map.json
+results/*/preprocessor_config.json
+results/*/video_preprocessor_config.json
+results/*/chat_template.jinja
+results/*/README.md
+results/*/config.json
+results/*/generation_config.json
+
+# Allow example evaluation outputs (JSON and CSV files in results)
+!results/**/*.json
+!results/**/*.csv
+
+# Data files (large datasets)
+data/
+medSG/
+*.zip
+*.tar.gz
+*.tar
+
+# Generated data (can be regenerated)
+data/generated_data_*/
+data/processed_data/
+data/raw_data/
+
+# Allow example data files
+!examples/
+
+# Logs and outputs
+*.log
+logs/
+wandb/
+tensorboard/
+runs/
+
+# HuggingFace cache
+.cache/
+.huggingface/
+transformers_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+.env.local
+
+# API keys and secrets (if any)
+*.key
+*.pem
+secrets/
+
+# Progress files
+*.progress.json
+*.rank*.json
+*.rank*.tmp
+
+# Debug files
+debug/
+*.debug
+
+# Large model files (if downloaded locally)
+models/
+checkpoints/
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# Test outputs
+test_outputs/
+preds_*.jsonl
+

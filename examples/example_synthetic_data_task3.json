@@ -1,0 +1,30 @@
+[
+  {
+    "id": "Task3_0",
+    "task": "multi_view",
+    "images": [
+      "raw_data/Task3/LUNA16_CT_RightLung_npy_imgs_casenum_148229375703208214308676934766_top.png",
+      "raw_data/Task3/LUNA16_CT_RightLung_npy_imgs_casenum_148229375703208214308676934766_front.png"
+    ],
+    "instruction1": "Identify the anatomical region of interest within the red bounding box in the first image.",
+    "instruction2": "Locate the corresponding anatomical structure in the second image for orientation and comparison purposes.",
+    "instruction3": "Examine the third image to identify any similar structures or features that match those observed in the first image's bounding box.",
+    "instruction4": "Cross-reference the identified structure in the third image with known anatomical landmarks to confirm its identity.",
+    "instruction5": "Integrate all observations to provide a comprehensive clinical interpretation of the shared object across the images.",
+    "reasoning": "The object marked by the red bounding box in the first image is identified as a specific anatomical structure, likely within the thoracic region. In the second image, this structure appears aligned with the corresponding area in the third image, suggesting successful registration across different imaging modalities. The clinical implication of detecting changes in this object's appearance or position between images could indicate pathological progression or response to treatment, emphasizing the importance of accurate multi-view analysis for diagnostic accuracy."
+  },
+  {
+    "id": "Task3_4",
+    "task": "multi_view",
+    "images": [
+      "raw_data/Task3/WORD_CT_Colon_npy_imgs_casenum_word_0016_front.png",
+      "raw_data/Task3/WORD_CT_Colon_npy_imgs_casenum_word_0016_top.png"
+    ],
+    "instruction1": "Identify the anatomical region of interest within the red bounding box on the first image.",
+    "instruction2": "Locate the corresponding area in the second image to confirm the presence of the same anatomical structure.",
+    "instruction3": "Examine the third image for any visible structures that match the characteristics of the identified object in the first image.",
+    "instruction4": "Assess the spatial orientation and relative position of the object in the third image compared to the first two images.",
+    "instruction5": "Based on the visual analysis across all three images, determine if the object in the first image is consistently present and identifiable in the third image.",
+    "reasoning": "The object within the red bounding box in the first image is identified as a specific anatomical structure, likely a section of the abdomen. In the second image, this same structure is visible but appears misaligned due to potential movement or imaging errors. Proper alignment is crucial for accurate diagnosis and treatment planning, as it ensures that any abnormalities or changes can be accurately assessed across different imaging modalities. The third image shows the object correctly aligned, providing a clearer view and facilitating better diagnostic accuracy."
+  }
+]

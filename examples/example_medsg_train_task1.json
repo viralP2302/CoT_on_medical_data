@@ -1,0 +1,56 @@
+[
+  {
+    "id": "Registered_Diff/iseg2017/MRI_WhiteMatter/T1/npy_imgs/casenum_5_sliceid_123",
+    "task": "Registered_Diff",
+    "images": [
+      "Task1/iseg2017_MRI_WhiteMatter_T1_npy_imgs_casenum_5_sliceid_123.png",
+      "Task1/iseg2017_MRI_WhiteMatter_T1_npy_imgs_ori_casenum_5_sliceid_123.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n<image>\nCarefully analyze these images and provide the coordinates of their difference."
+      },
+      {
+        "from": "gpt",
+        "value": "<|box_start|>(251,183),(271,191)<|box_end|>"
+      }
+    ]
+  },
+  {
+    "id": "Registered_Diff/MSD_Task05/MRI_ProstatePeripheralZone/ADC/npy_imgs/casenum_40_sliceid_11",
+    "task": "Registered_Diff",
+    "images": [
+      "Task1/MSD_Task05_MRI_ProstatePeripheralZone_ADC_npy_imgs_casenum_40_sliceid_11.png",
+      "Task1/MSD_Task05_MRI_ProstatePeripheralZone_ADC_npy_imgs_ori_casenum_40_sliceid_11.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n<image>\nExamine the two images and give me the coordinates of the region where they differ."
+      },
+      {
+        "from": "gpt",
+        "value": "<|box_start|>(173,178),(194,193)<|box_end|>"
+      }
+    ]
+  },
+  {
+    "id": "Registered_Diff/AbdomenCT1K/CT_Liver/npy_imgs/casenum_00692_sliceid_76",
+    "task": "Registered_Diff",
+    "images": [
+      "Task1/AbdomenCT1K_CT_Liver_npy_imgs_casenum_00692_sliceid_76.png",
+      "Task1/AbdomenCT1K_CT_Liver_npy_imgs_ori_casenum_00692_sliceid_76.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\n<image>\nLook closely at the two images and provide the coordinates where they differ."
+      },
+      {
+        "from": "gpt",
+        "value": "<|box_start|>(275,156),(287,172)<|box_end|>"
+      }
+    ]
+  }
+]

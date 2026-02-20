@@ -1,0 +1,40 @@
+# Core Deep Learning Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.40.0
+accelerate>=0.20.0
+
+# Vision and Image Processing
+Pillow>=9.0.0
+numpy>=1.21.0
+
+# Dataset and Model Hub
+datasets>=2.14.0
+huggingface-hub>=0.16.0
+fsspec>=2023.1.0
+
+# Parameter-Efficient Fine-Tuning
+peft>=0.6.0
+
+# Utilities
+tqdm>=4.65.0
+pathlib2>=2.3.7; python_version < '3.4'
+
+# Optional: Experiment Tracking
+wandb>=0.15.0
+
+# Optional: Video Processing (for Mantis evaluation)
+decord>=0.6.0
+
+# Optional: Qwen Vision-Language Utilities
+# qwen-vl-utils (install separately if using Qwen models)
+
+# Optional: OpenAI API Client (for vLLM server evaluation)
+openai>=1.0.0
+
+# Optional: Google Generative AI (for benchmarking data generation)
+google-generativeai>=0.3.0
+
+# Optional: Flash Attention (for faster training/inference)
+# flash-attn>=2.0.0  # Install separately with proper CUDA support
+
